@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -34,5 +34,114 @@
   }
   to {
     transform: rotate(360deg);
+  }
+} */
+
+
+
+.container{
+  height: 100vh;
+  background: linear-gradient(to bottom, white, rgb(15, 153, 184));
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  color: rgb(7, 75, 111);
+  padding: 30px;
+}
+
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 90%;
+  margin: 20px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 10px 40px 10px 40px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.search-container .search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  cursor: pointer;
+}
+.weather-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.weather-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.weather-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  text-align: right;
+}
+
+/* Spinner and Error wrapper */
+.centered {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  min-height: 200px;       /* or 100vh for full page */
+  text-align: center;
+  flex-direction: column;  /* stack spinner and text vertically */
+}
+
+/* Spinner */
+.spinner {
+  margin: 10px 0;
+}
+
+/* Error message */
+.error-message {
+  color: red;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+
+@media (max-width: 500px) {
+  .weather-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .weather-right {
+    align-items: flex-start;
+  }
+   .search-container {
+    max-width: 90%;
+  }
+
+  .search-container input {
+    font-size: 14px;
+    padding: 8px 35px 8px 10px;
+  }
+
+  .search-container .search-icon {
+    left: 10px;
   }
 }
